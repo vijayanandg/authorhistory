@@ -1,6 +1,6 @@
 # Author History
 
-Small Spring Boot service that returns an author's profile description and article titles.
+Spring Boot service that returns an author's profile description and article titles.
 
 ## Run
 
